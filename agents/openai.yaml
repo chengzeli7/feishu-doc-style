@@ -1,0 +1,7 @@
+interface:
+  display_name: "飞书文档大师排版"
+  short_description: "按读者任务编排飞书文档架构、820px原生组件、中文微排版与真实视觉终审"
+  default_prompt: "使用 $feishu-doc-style 按读者任务编排这篇飞书文档，完成中文微排版、原生组件布局与交付前视觉检查。"
+
+policy:
+  allow_implicit_invocation: true
